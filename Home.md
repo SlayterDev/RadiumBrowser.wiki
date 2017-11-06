@@ -1,4 +1,4 @@
-# Welcome to the RadiumBrowser wiki!
+# Welcome to the Radium Web Browser wiki!
 
 The Radium Web Browser can be extended using JavaScript. When creating a script within the app you will have the option to inject the script before the web page loads or after. Any JavaScript that is compatible with WebKit should be valid within Radium. On this page I'll include some example scripts you can copy and paste into the app. Additionally, if you have JavaScript files in another app, you can import them in to Radium using the other apps share/export functionality.
 
